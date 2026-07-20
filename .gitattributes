@@ -1,0 +1,5 @@
+# Ensure shell scripts always use LF line endings (not CRLF)
+*.sh text eol=lf
+*.bash text eol=lf
+Dockerfile text eol=lf
+*.template text eol=lf
