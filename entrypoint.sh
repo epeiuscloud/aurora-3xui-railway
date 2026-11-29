@@ -3,7 +3,7 @@ set -e
 
 echo "🚀 Launching panel with reverse proxy..."
 
-export GATEWAY_PORT=2233
+export GATEWAY_PORT=3000
 
 cd /usr/local/x-ui
 
